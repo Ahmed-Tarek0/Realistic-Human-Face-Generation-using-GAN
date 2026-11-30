@@ -6,4 +6,3 @@ scipy
 jupyter
 nbconvert
 ipykernel
-kaggle
