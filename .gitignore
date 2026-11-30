@@ -230,3 +230,5 @@ output/
 *.log
 .env
 *.token
+# Local Claude Code settings
+.claude/
