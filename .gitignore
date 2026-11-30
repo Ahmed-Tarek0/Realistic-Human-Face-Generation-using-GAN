@@ -221,3 +221,16 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# ----- Face GAN project -----
+# Dataset (downloaded separately, ~1.4 GB)
+data/
+# Kaggle run downloads and logs
+output/
+*.log
+# Credentials: never commit API tokens
+.kaggle/
+kaggle.json
+access_token
+*.token
+.env
